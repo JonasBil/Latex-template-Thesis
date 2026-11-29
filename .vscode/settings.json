@@ -11,10 +11,7 @@
                 "-pdf",
                 "-outdir=%OUTDIR%",
                 "%DOC%"
-            ],
-            "env": {
-                "TEXINPUTS": "./styles:$TEXINPUTS"
-            }
+            ]
         }
     ],
     "latex-workshop.latex.recipes": [
@@ -38,7 +35,7 @@
     ],
     "latex-workshop.view.pdf.viewer": "tab",
 
-    // Zotero LaTeX extension: Set the default citation command to \cite 
-    "zotero.latexCommand": "cite",
-    "latex-utilities.zotero.latexCommand": "cite"
+    // Zotero LaTeX extension: Set the default citation command to \parencite (biblatex APA style)
+    "zotero.latexCommand": "parencite",
+    "latex-utilities.zotero.latexCommand": "parencite"
 }

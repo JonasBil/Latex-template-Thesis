@@ -216,9 +216,8 @@
     \begin{tikzpicture}[remember picture,overlay]
         \node[anchor=south,inner sep=0pt] at ([yshift=16mm]current page.south) {\includegraphics{styles/Style_assets/blue_footer.pdf}};
     \end{tikzpicture}%
-
-    \restoregeometry
-\end{titlepage}
+\end{titlepage}%
+\restoregeometry
 }
 
 % =============================================================================
@@ -242,7 +241,7 @@
         commercial use, and for submitting this publication in scientific contests.\par
     }{}
     \ifthenelse{\boolean{copyrightkul} \and \boolean{copyrightvub}}{%
-        \vspace{6pt}
+        \vspace{8pt}
     }{}
     \ifthenelse{\boolean{copyrightvub}}{%
         \noindent\textcopyright\ Copyright by Vrije Universiteit Brussel\par
@@ -253,7 +252,7 @@
         Pleinlaan 2, 1050 Brussel, Telephone +32 (0)2 629 33.57.\par
         \noindent A written permission of the promoter is also required to use the methods,
         products, schematics and programs described in this work for industrial or
-        commercial use, and for submitting this publication in scientific contests.
+        commercial use, and for submitting this publication in scientific contests. \par
     }{}
     }%
     \newpage
